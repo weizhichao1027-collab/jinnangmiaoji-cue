@@ -196,7 +196,13 @@ def verify():
         assert actual == expected, f'{location}: sitemap hreflang'
     facts = json.loads((ROOT / 'app-facts.json').read_text())
     assert facts['historySync'] is False and 'trialUses' not in facts['lifetimeUnlock']
-    assert facts['trialPolicies']['mac']['uses'] == 20
+    mac_trial = facts['trialPolicies']['mac']
+    assert mac_trial['model'] == 'optional-timed' and mac_trial['days'] == 7 and mac_trial['hours'] == 168
+    assert mac_trial['autoCharge'] is False and mac_trial['restartsOnRestore'] is False
+    assert mac_trial['legacyPerUseCountsRemain'] is True and mac_trial['legacyPerUseCap'] == 20
+    assert mac_trial['releasedVersion'] == config['platforms']['mac']['version']
+    assert mac_trial['productId'] == 'com.wzc.jinnangmiaoji.mac.trial7days'
+    assert 'uses' not in mac_trial
     assert facts['trialPolicies']['ios']['days'] == 7 and facts['trialPolicies']['ios']['autoCharge'] is False
     ios_trial = facts['trialPolicies']['ios']
     assert ios_trial['releasedVersion'] == config['platforms']['iphone']['version'] and ios_trial['status'] == 'released'

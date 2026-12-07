@@ -1,0 +1,1187 @@
+{
+  "schemaVersion": 1,
+  "releaseDate": "2026-12-07",
+  "storeVersion": "iOS 1.1.4",
+  "sourceRoot": "docs/designs/store-previews-2026-12-04",
+  "keptMacScreenshots": "shots/release-20261114/mac",
+  "generator": "prepare-release-assets.py --mobile-20261207",
+  "pillowVersion": "12.3.0",
+  "imageCount": 65,
+  "totalBytes": 7816363,
+  "evidenceStatement": {
+    "zh-Hans": "iPhone、iPad 与 Apple Watch 画面来自已上架 1.1.4 使用的 2026-12-04 商店图。Mac 网页继续使用仍在销售的 1.2.4 画面。笔记、纪要和时长含合成示例。",
+    "en": "iPhone, iPad and Apple Watch images come from the 2026-12-04 store artwork used by the live 1.1.4 release. Mac images on the site remain the artwork still on sale with 1.2.4. Notes, summaries and durations include synthetic examples."
+  },
+  "images": [
+    {
+      "platform": "iphone",
+      "locale": "zh-Hans",
+      "theme": "02-transcript",
+      "source": "iphone/exports/简体中文/02-transcript-zh-Hans.png",
+      "sourceSha256": "42843029bd59ae5a796fd9c12393621016657bb546c24217184548cd780beda0",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/zh-Hans/01.jpg",
+      "outputSha256": "c49a8cee0066af9d4b8ec765d7bb30767d135a336681c6f0f4cc2ae932da482e",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 165034
+    },
+    {
+      "platform": "iphone",
+      "locale": "zh-Hans",
+      "theme": "04-replay",
+      "source": "iphone/exports/简体中文/04-replay-zh-Hans.png",
+      "sourceSha256": "7ba5d3e8865648ddb94f5e84c70ace01ff15dc76679ecf802bdcbaae8b141609",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/zh-Hans/02.jpg",
+      "outputSha256": "bc6aa6cc52ac28eee7918cdd7f43ce264d3d888455acf120e09b36d4574f9307",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 137649
+    },
+    {
+      "platform": "iphone",
+      "locale": "zh-Hans",
+      "theme": "06-summary-export",
+      "source": "iphone/exports/简体中文/06-summary-export-zh-Hans.png",
+      "sourceSha256": "f5e4a77c07503e8f7bdf382e64e77fbc840c1726050268bfc30bebcd421527e2",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/zh-Hans/03.jpg",
+      "outputSha256": "7fad6e87e132175d8fd0d5be3f83350055cf6b0d56665f955db79fbee8a4993f",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 158343
+    },
+    {
+      "platform": "ipad",
+      "locale": "zh-Hans",
+      "theme": "02-transcript",
+      "source": "wide/ipad/exports/简体中文/02-transcript.png",
+      "sourceSha256": "3a88272d6c076948e5c9f76d365d808e018e6ea53d0c717c8f5c1975f0118469",
+      "sourceDimensions": [
+        2752,
+        2064
+      ],
+      "output": "ipad/zh-Hans/01.jpg",
+      "outputSha256": "2ce697a6f26d8e7a11a8fde75c959c104905392500e9edf0670880c93e22dc07",
+      "outputDimensions": [
+        1032,
+        774
+      ],
+      "outputBytes": 90835
+    },
+    {
+      "platform": "watch",
+      "locale": "zh-Hans",
+      "theme": "02-start",
+      "source": "watch/watch/exports/zh-Hans/02-start.png",
+      "sourceSha256": "7e2971135acbcfcb12eb40d7121370b28ac51554af1d37c42e3d0afb19c2535b",
+      "sourceDimensions": [
+        1248,
+        1488
+      ],
+      "output": "watch/zh-Hans/01.jpg",
+      "outputSha256": "c6bb04ef6f38c9d142ea65e1f166018d9669dfc441c7a9a53a0631ab2035d692",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 41654
+    },
+    {
+      "platform": "iphone",
+      "locale": "zh-Hant",
+      "theme": "02-transcript",
+      "source": "iphone/exports/繁体中文/02-transcript-zh-Hant.png",
+      "sourceSha256": "eee5ae7b5b7e6c8281cd3f8e2a358c665f6fe158cc17ff6131e4a688fa29eefd",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/zh-Hant/01.jpg",
+      "outputSha256": "712b4e2325b9e4c45595b0a18037a7b5501a24631e1e9ea1291fd6b1e97c54a8",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 167634
+    },
+    {
+      "platform": "iphone",
+      "locale": "zh-Hant",
+      "theme": "04-replay",
+      "source": "iphone/exports/繁体中文/04-replay-zh-Hant.png",
+      "sourceSha256": "8cd4bb58ab3a682d655501f768e9cc513ed4ed94122c397cc5fbacb4b9dbfa09",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/zh-Hant/02.jpg",
+      "outputSha256": "f9e26d969f158297742630c5dba346c80d589b041d96eedf820effe2b3abee7b",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 141713
+    },
+    {
+      "platform": "iphone",
+      "locale": "zh-Hant",
+      "theme": "06-summary-export",
+      "source": "iphone/exports/繁体中文/06-summary-export-zh-Hant.png",
+      "sourceSha256": "4e25046bddc74f64241901ddfa2a5cc04850467885ab8a1f17584467e7fea6a7",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/zh-Hant/03.jpg",
+      "outputSha256": "5eb0010bd3ab08d4bb87b767d8070e0b3d76f0c05e7ea81008c7e8466757d030",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 159986
+    },
+    {
+      "platform": "ipad",
+      "locale": "zh-Hant",
+      "theme": "02-transcript",
+      "source": "wide/ipad/exports/繁体中文/02-transcript.png",
+      "sourceSha256": "f7911b52e89a3573f64db591e8359c0ba19df7fe74942d48e03a8726346e417e",
+      "sourceDimensions": [
+        2752,
+        2064
+      ],
+      "output": "ipad/zh-Hant/01.jpg",
+      "outputSha256": "b9f0afa4b302f27aa3bfd995a19508b16a2d2f993db07e57f3d5a2d5408efe8f",
+      "outputDimensions": [
+        1032,
+        774
+      ],
+      "outputBytes": 91609
+    },
+    {
+      "platform": "watch",
+      "locale": "zh-Hant",
+      "theme": "02-start",
+      "source": "watch/watch/exports/zh-Hant/02-start.png",
+      "sourceSha256": "0026ac0cc61f2f2ab95d7150ec855ea4c53526c657640c5958343a08f4656431",
+      "sourceDimensions": [
+        1248,
+        1488
+      ],
+      "output": "watch/zh-Hant/01.jpg",
+      "outputSha256": "8e60a569b1b75c2a9bce199864f3bb0b272574c3e8a6127b3a7c6b79298c101c",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 42026
+    },
+    {
+      "platform": "iphone",
+      "locale": "en",
+      "theme": "02-transcript",
+      "source": "iphone/exports/英文/02-transcript-en.png",
+      "sourceSha256": "a6733e5513500075411dc46976d932e1361fbc177f31a731ae1208bc85899a0c",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/en/01.jpg",
+      "outputSha256": "ff2ea04cb1f5402696bfc2bdb9f5f77e8e9ef3f243e83aa010597de3440d7b07",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 176173
+    },
+    {
+      "platform": "iphone",
+      "locale": "en",
+      "theme": "04-replay",
+      "source": "iphone/exports/英文/04-replay-en.png",
+      "sourceSha256": "be6cb7f3ba96b30e895c0606bbb05a4dc68375c26df4580222189c12ec6cdb51",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/en/02.jpg",
+      "outputSha256": "cde4b4377483eb744d1f4d0fa6eb782f67f98d9a422f1f727788a6af09e4845c",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 142358
+    },
+    {
+      "platform": "iphone",
+      "locale": "en",
+      "theme": "06-summary-export",
+      "source": "iphone/exports/英文/06-summary-export-en.png",
+      "sourceSha256": "7ddf3929b183ba63d3012fde50e4b2db4cca443d02e5b60106a48c3a7eff4ae9",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/en/03.jpg",
+      "outputSha256": "d31b4aaeba97c89fbe16db59f43c91d9df19760716499efba81875d1c8f0fa1f",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 156044
+    },
+    {
+      "platform": "ipad",
+      "locale": "en",
+      "theme": "02-transcript",
+      "source": "wide/ipad/exports/英文/02-transcript.png",
+      "sourceSha256": "6c5974b8fcb055a1e36bfc42adb7777e2f4a5d8cbf845bf4d111f9bcde5ece62",
+      "sourceDimensions": [
+        2752,
+        2064
+      ],
+      "output": "ipad/en/01.jpg",
+      "outputSha256": "4332106d10cfb7347cd7a855f6d868b2e348f5d9e548bb2e731baf0707335280",
+      "outputDimensions": [
+        1032,
+        774
+      ],
+      "outputBytes": 99014
+    },
+    {
+      "platform": "watch",
+      "locale": "en",
+      "theme": "02-start",
+      "source": "watch/watch/exports/en/02-start.png",
+      "sourceSha256": "b72dd308dbbf7cdc67bf4a0eae891ab1724c07e02c5d74d9c719ad41600a0238",
+      "sourceDimensions": [
+        1248,
+        1488
+      ],
+      "output": "watch/en/01.jpg",
+      "outputSha256": "21c003d6685e175f99a2bb60a34d9209b84bd3ba0cf1953cfb87f206a23b1f6f",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 44892
+    },
+    {
+      "platform": "iphone",
+      "locale": "ja",
+      "theme": "02-transcript",
+      "source": "iphone/exports/日文/02-transcript-ja.png",
+      "sourceSha256": "5003ca8fd5232a3be6af2a08443f85e4dbd3221f897e4114d2d245ec028808fe",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/ja/01.jpg",
+      "outputSha256": "5595f5a431a54bd9c76420d1ad876b9e8c5c0337cb6eda323faa0bdb3f1d60fd",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 174326
+    },
+    {
+      "platform": "iphone",
+      "locale": "ja",
+      "theme": "04-replay",
+      "source": "iphone/exports/日文/04-replay-ja.png",
+      "sourceSha256": "a70ecbfa67af2967d7ddd76170b276264bc37dde00f9dc855e766baff3ace581",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/ja/02.jpg",
+      "outputSha256": "bf3519784a62ea3c61aa2e34594307165231497dd92e83d08f96c31516204329",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 142599
+    },
+    {
+      "platform": "iphone",
+      "locale": "ja",
+      "theme": "06-summary-export",
+      "source": "iphone/exports/日文/06-summary-export-ja.png",
+      "sourceSha256": "9ca4be82812c2c39caa54896bc0da2acf6ede16f54c007b674a4bb8f38c6acab",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/ja/03.jpg",
+      "outputSha256": "1bd164f3369a0fef3b5ada7db85d765983e666aec7fc7cdc135fc7569b037389",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 158039
+    },
+    {
+      "platform": "ipad",
+      "locale": "ja",
+      "theme": "02-transcript",
+      "source": "wide/ipad/exports/日文/02-transcript.png",
+      "sourceSha256": "9d7e6ded7468b56204cf0f166c8d63f859326ed4267fd4afcff0193ff7de90c0",
+      "sourceDimensions": [
+        2752,
+        2064
+      ],
+      "output": "ipad/ja/01.jpg",
+      "outputSha256": "93dff7507fc64578bc90e97d24cde5dd74f6c4e7f231272d023f64369b33d690",
+      "outputDimensions": [
+        1032,
+        774
+      ],
+      "outputBytes": 97400
+    },
+    {
+      "platform": "watch",
+      "locale": "ja",
+      "theme": "02-start",
+      "source": "watch/watch/exports/ja/02-start.png",
+      "sourceSha256": "4b762f8da2ff1f0c416f42410aaa53730e24da510003fecfd5f9512769468ff3",
+      "sourceDimensions": [
+        1248,
+        1488
+      ],
+      "output": "watch/ja/01.jpg",
+      "outputSha256": "02ab80fea344aa3ac8da5228692a8c17d356886cc6869b9f10b7790b617aa92a",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 43966
+    },
+    {
+      "platform": "iphone",
+      "locale": "ko",
+      "theme": "02-transcript",
+      "source": "iphone/exports/韩文/02-transcript-ko.png",
+      "sourceSha256": "79d1140a4c90eda2226ada8d85824fa4cbbecfcfa7ea568b623ac6ec5a111274",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/ko/01.jpg",
+      "outputSha256": "3967efca98579a50833d5a8bb760e74b2af322710f0de59fcc9d34629c558f8b",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 162068
+    },
+    {
+      "platform": "iphone",
+      "locale": "ko",
+      "theme": "04-replay",
+      "source": "iphone/exports/韩文/04-replay-ko.png",
+      "sourceSha256": "04dc4f4ec3d839e0866297551039aca55aa46af8e9f06da832af92d8ee7bf6cc",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/ko/02.jpg",
+      "outputSha256": "249067f2dce87e1c9a5298c6b4cb99658abd1918f06d70d1d2c9b5acca650202",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 130122
+    },
+    {
+      "platform": "iphone",
+      "locale": "ko",
+      "theme": "06-summary-export",
+      "source": "iphone/exports/韩文/06-summary-export-ko.png",
+      "sourceSha256": "dd0a23e156dbd44e48322c64ac15921a10db73db68b87d1e785b391049540fcb",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/ko/03.jpg",
+      "outputSha256": "194bc913f8409c1911ca74cb3c005463bdd46dd33065929a2da0065e09c0db04",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 145294
+    },
+    {
+      "platform": "ipad",
+      "locale": "ko",
+      "theme": "02-transcript",
+      "source": "wide/ipad/exports/韩文/02-transcript.png",
+      "sourceSha256": "73c81a3357ccf17b862bb81e9778f4fea0649c8f4e0a223c294414db61346f0a",
+      "sourceDimensions": [
+        2752,
+        2064
+      ],
+      "output": "ipad/ko/01.jpg",
+      "outputSha256": "a18f6d59b41a08ef47cc6a8ac1149a89131215bae1443575d86f313e0f982c92",
+      "outputDimensions": [
+        1032,
+        774
+      ],
+      "outputBytes": 90389
+    },
+    {
+      "platform": "watch",
+      "locale": "ko",
+      "theme": "02-start",
+      "source": "watch/watch/exports/ko/02-start.png",
+      "sourceSha256": "446562ea4152edf8401f4c9f19b6b9452b1b9b7a6d0dd6ed9ebe653395b6724e",
+      "sourceDimensions": [
+        1248,
+        1488
+      ],
+      "output": "watch/ko/01.jpg",
+      "outputSha256": "b6996df38e3326be7ae22155420925613c1039fc30ff330d0ce14b76f268f772",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 43325
+    },
+    {
+      "platform": "iphone",
+      "locale": "es",
+      "theme": "02-transcript",
+      "source": "iphone/exports/西班牙文/02-transcript-es.png",
+      "sourceSha256": "1aea23a7dd65e7801dea05ba2d623d62291b23cf8f86addd6eff8049ccbe0d59",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/es/01.jpg",
+      "outputSha256": "a3e3742c8ec9daadb2f180a6f92af292a336c6dae88eb93e82474b679e003cfc",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 176898
+    },
+    {
+      "platform": "iphone",
+      "locale": "es",
+      "theme": "04-replay",
+      "source": "iphone/exports/西班牙文/04-replay-es.png",
+      "sourceSha256": "bd87b32ac506aee12f717838a3334996223d5b5d42ef7dfda7f1f40df1c0bce0",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/es/02.jpg",
+      "outputSha256": "56a503c4248eaf76e6143ed45432919225c2154575d3d27ddc4c801e127ed1bf",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 144057
+    },
+    {
+      "platform": "iphone",
+      "locale": "es",
+      "theme": "06-summary-export",
+      "source": "iphone/exports/西班牙文/06-summary-export-es.png",
+      "sourceSha256": "a25d5d4302ddf2e8596a37b2ec26331ebe844e95b9a9f4cfc2dea5934119dbee",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/es/03.jpg",
+      "outputSha256": "7678818575dc6f4d2928ae988dc106fcedaafc9ca9c855cf329187c90d009ec9",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 162450
+    },
+    {
+      "platform": "ipad",
+      "locale": "es",
+      "theme": "02-transcript",
+      "source": "wide/ipad/exports/西班牙文/02-transcript.png",
+      "sourceSha256": "8217febeb624f02461d2be7cf37d723fa73b16594cd257b71ac5e2e4c7b8580b",
+      "sourceDimensions": [
+        2752,
+        2064
+      ],
+      "output": "ipad/es/01.jpg",
+      "outputSha256": "6203b7973027b1327657f6ad96e5a5a5aaa843f32dec4bdca209412a9ad6e629",
+      "outputDimensions": [
+        1032,
+        774
+      ],
+      "outputBytes": 100693
+    },
+    {
+      "platform": "watch",
+      "locale": "es",
+      "theme": "02-start",
+      "source": "watch/watch/exports/es/02-start.png",
+      "sourceSha256": "4f5d4b0912df9ed1a4ebadf9c263e28c0944c67312b7398e2cd4dd4ac407bb62",
+      "sourceDimensions": [
+        1248,
+        1488
+      ],
+      "output": "watch/es/01.jpg",
+      "outputSha256": "adf2d60dc2bdb07eb4f21c971ace4429beab898480f3c043cc21614c712ab352",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 44906
+    },
+    {
+      "platform": "iphone",
+      "locale": "fr",
+      "theme": "02-transcript",
+      "source": "iphone/exports/法文/02-transcript-fr.png",
+      "sourceSha256": "bb2818fac3c2989996bca2d129a58a0554a50f90d211b24299e1f1fd28e5a315",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/fr/01.jpg",
+      "outputSha256": "0ffa095efcb4fcf4f17d6e458192e56e59377b00240d3783eaf7cecbbc9ccf25",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 176736
+    },
+    {
+      "platform": "iphone",
+      "locale": "fr",
+      "theme": "04-replay",
+      "source": "iphone/exports/法文/04-replay-fr.png",
+      "sourceSha256": "be2353aec0d9120c9f4225cefa93b8e6dabc689572b1e490d0f09c033f467461",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/fr/02.jpg",
+      "outputSha256": "bed8fc32167b005e068a98a9a6c3381954486e8ec42bdcbe65febf39f3b51cd3",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 143276
+    },
+    {
+      "platform": "iphone",
+      "locale": "fr",
+      "theme": "06-summary-export",
+      "source": "iphone/exports/法文/06-summary-export-fr.png",
+      "sourceSha256": "ec7f8a121d02f75b569b294c0c60c72ad0f830af2093e194af3678b33925f813",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/fr/03.jpg",
+      "outputSha256": "9ec643527bf2f85a1205254298a22fa306a6afd1ef188b4567240e2ed3155fe7",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 157113
+    },
+    {
+      "platform": "ipad",
+      "locale": "fr",
+      "theme": "02-transcript",
+      "source": "wide/ipad/exports/法文/02-transcript.png",
+      "sourceSha256": "5f9a95ca91a3af644d7d67f82487a79d0d3a469aa7436b85e20fd02e0c6446b7",
+      "sourceDimensions": [
+        2752,
+        2064
+      ],
+      "output": "ipad/fr/01.jpg",
+      "outputSha256": "dd28c77c8b430ce2189dbebe2a0f298d0b01d2981535bfac4d89629b5f0ad5a1",
+      "outputDimensions": [
+        1032,
+        774
+      ],
+      "outputBytes": 100691
+    },
+    {
+      "platform": "watch",
+      "locale": "fr",
+      "theme": "02-start",
+      "source": "watch/watch/exports/fr/02-start.png",
+      "sourceSha256": "f0cd8d5f0f2b8cbbf20634a6e576aa616a701e69a3a789c90bd755994a420ae5",
+      "sourceDimensions": [
+        1248,
+        1488
+      ],
+      "output": "watch/fr/01.jpg",
+      "outputSha256": "2719220b31d9b26959126d639278dcc837b02cc1e927c134bb499eb560a7f236",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 44834
+    },
+    {
+      "platform": "iphone",
+      "locale": "de",
+      "theme": "02-transcript",
+      "source": "iphone/exports/德文/02-transcript-de.png",
+      "sourceSha256": "3da00957ef40cbfaca73d6b360613f2514226198d805f27d3cda5d4180c67869",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/de/01.jpg",
+      "outputSha256": "92ff821b35db3c233b999b882e2a35f5b29a2ab6efa4c461785d6f9051880137",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 181493
+    },
+    {
+      "platform": "iphone",
+      "locale": "de",
+      "theme": "04-replay",
+      "source": "iphone/exports/德文/04-replay-de.png",
+      "sourceSha256": "3ac2b99ec1f9336efe0b538c1b6a34fc5151b036dccf6221021f449fc6a5c9d7",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/de/02.jpg",
+      "outputSha256": "efb3e95ed6623ce6669ed1cb79f29277b0b4e4883295bb1575d6add061c3af0d",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 146942
+    },
+    {
+      "platform": "iphone",
+      "locale": "de",
+      "theme": "06-summary-export",
+      "source": "iphone/exports/德文/06-summary-export-de.png",
+      "sourceSha256": "ee59a9b1c15ea07cc04ec1c8d64e044f86b8c2674af654836bfe3d0ee400dddc",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/de/03.jpg",
+      "outputSha256": "cc2cfd7691f7566e385718c5757e1e0376089c85a00afd77537881ed2f7e5c02",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 160603
+    },
+    {
+      "platform": "ipad",
+      "locale": "de",
+      "theme": "02-transcript",
+      "source": "wide/ipad/exports/德文/02-transcript.png",
+      "sourceSha256": "8322052d54442070ce59f7dd13d5955e85133fb32f69d4455d78e7a547eb9201",
+      "sourceDimensions": [
+        2752,
+        2064
+      ],
+      "output": "ipad/de/01.jpg",
+      "outputSha256": "2e094b18defb943d63d9019e37490c9c72d00fc358eee437f7e266890ab8878c",
+      "outputDimensions": [
+        1032,
+        774
+      ],
+      "outputBytes": 104534
+    },
+    {
+      "platform": "watch",
+      "locale": "de",
+      "theme": "02-start",
+      "source": "watch/watch/exports/de/02-start.png",
+      "sourceSha256": "846a397133875986779630e4e9da9c614d74077b20083cdedb9a9fd8470c9678",
+      "sourceDimensions": [
+        1248,
+        1488
+      ],
+      "output": "watch/de/01.jpg",
+      "outputSha256": "fe19e3cd7a061d1a7967f608e86a82e984405953ffdefa101022f3e19e3f4e92",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 46810
+    },
+    {
+      "platform": "iphone",
+      "locale": "pt-BR",
+      "theme": "02-transcript",
+      "source": "iphone/exports/巴西葡萄牙文/02-transcript-pt-BR.png",
+      "sourceSha256": "d7d7c9d2af2744d8a3cead3cdcb91fb61a0177564e09c9afa7bd44944d0a9742",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/pt-BR/01.jpg",
+      "outputSha256": "d35550e16e5ecccbd07ecaadc64befaf3174f479517dc4ca14bc4b9d187d16bf",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 169677
+    },
+    {
+      "platform": "iphone",
+      "locale": "pt-BR",
+      "theme": "04-replay",
+      "source": "iphone/exports/巴西葡萄牙文/04-replay-pt-BR.png",
+      "sourceSha256": "14d9a066a92b1cf3e68088c8d5de1ffea092dd41bf41cac9bfb077ef445e12ea",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/pt-BR/02.jpg",
+      "outputSha256": "ebdcf4189963b9479744b97faf6e80471bfa986d746bd6ecbc046e46856c2604",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 145567
+    },
+    {
+      "platform": "iphone",
+      "locale": "pt-BR",
+      "theme": "06-summary-export",
+      "source": "iphone/exports/巴西葡萄牙文/06-summary-export-pt-BR.png",
+      "sourceSha256": "e1fc3d33114db461670ce9f8e044e3edd8e29d669edd781abe89adef39f965b8",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/pt-BR/03.jpg",
+      "outputSha256": "7ba23596a4df12eeab6837284b49a45622565b0d42a2aa1bdfddccd0a8585cae",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 159473
+    },
+    {
+      "platform": "ipad",
+      "locale": "pt-BR",
+      "theme": "02-transcript",
+      "source": "wide/ipad/exports/巴西葡萄牙文/02-transcript.png",
+      "sourceSha256": "3aef81c07e686ec167c948878c7e6c9a2cb3594497c679fdf24873dac625416e",
+      "sourceDimensions": [
+        2752,
+        2064
+      ],
+      "output": "ipad/pt-BR/01.jpg",
+      "outputSha256": "1c92497e57f670731251b95154a627f571dad69ff44d4f188bf2f5f0e2de5da5",
+      "outputDimensions": [
+        1032,
+        774
+      ],
+      "outputBytes": 98736
+    },
+    {
+      "platform": "watch",
+      "locale": "pt-BR",
+      "theme": "02-start",
+      "source": "watch/watch/exports/pt-BR/02-start.png",
+      "sourceSha256": "187a669a66f1a45acb91f662bd19da12601dd9f41fe6176e33788b4ae8b2a235",
+      "sourceDimensions": [
+        1248,
+        1488
+      ],
+      "output": "watch/pt-BR/01.jpg",
+      "outputSha256": "cc4d9625c3d94e6c8a840ae20a6c2c6569081a0eb2e2dfead4bd5f9cc1e06995",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 44870
+    },
+    {
+      "platform": "iphone",
+      "locale": "ru",
+      "theme": "02-transcript",
+      "source": "iphone/exports/俄文/02-transcript-ru.png",
+      "sourceSha256": "799ca44b1ef76b928d574ab12cdb70917ee1ea3ee664eaa5fec4b3aac9aed8db",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/ru/01.jpg",
+      "outputSha256": "f3e5085f8c0c503ef43048531ebde288436cf2886d5bbcf74af524faa534550e",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 176531
+    },
+    {
+      "platform": "iphone",
+      "locale": "ru",
+      "theme": "04-replay",
+      "source": "iphone/exports/俄文/04-replay-ru.png",
+      "sourceSha256": "85292e0a9cb8a2101468525bf2763b73fa1cd62e8ad1cfb1ac84d128536e346c",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/ru/02.jpg",
+      "outputSha256": "4d355d6c28c7980f2ef7def2e3479bbb241da7e8086b6af01f6cb0458e950258",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 145349
+    },
+    {
+      "platform": "iphone",
+      "locale": "ru",
+      "theme": "06-summary-export",
+      "source": "iphone/exports/俄文/06-summary-export-ru.png",
+      "sourceSha256": "86e9d995672608e73d7d1b64f252dd78fa85db3198bd1b739a5458121f11f581",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/ru/03.jpg",
+      "outputSha256": "eac2174a380d06dab5b72d6eb747e8546541c7accdbe29c10fbd5a96eaac9fe0",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 160758
+    },
+    {
+      "platform": "ipad",
+      "locale": "ru",
+      "theme": "02-transcript",
+      "source": "wide/ipad/exports/俄文/02-transcript.png",
+      "sourceSha256": "4be6acd07ed48b98ada479695980723ad26e2fdd0a084f563d0793689bbb0f1b",
+      "sourceDimensions": [
+        2752,
+        2064
+      ],
+      "output": "ipad/ru/01.jpg",
+      "outputSha256": "dde7e5d3b441b9ec2302b8e5fe33eeb29f5455f1e4c110b62cd3e65989b402fb",
+      "outputDimensions": [
+        1032,
+        774
+      ],
+      "outputBytes": 100328
+    },
+    {
+      "platform": "watch",
+      "locale": "ru",
+      "theme": "02-start",
+      "source": "watch/watch/exports/ru/02-start.png",
+      "sourceSha256": "2bfa62e2e01655401b90d32885d60cfb077621cef4c238a8f07fe6714a557fd4",
+      "sourceDimensions": [
+        1248,
+        1488
+      ],
+      "output": "watch/ru/01.jpg",
+      "outputSha256": "481364c8a4122df2647ad5ead04cdd1236a47cc669cfa34f7d9169655c314c3e",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 46236
+    },
+    {
+      "platform": "iphone",
+      "locale": "ar",
+      "theme": "02-transcript",
+      "source": "iphone/exports/阿拉伯文/02-transcript-ar.png",
+      "sourceSha256": "131b7259b72671f5069d384595b42f57ab84fd31dc1a159b6ec22aa409438141",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/ar/01.jpg",
+      "outputSha256": "d130e4afee931d51ec7b2551a1caa6a95ce39427b19a778a708fba17b0fde4cb",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 145096
+    },
+    {
+      "platform": "iphone",
+      "locale": "ar",
+      "theme": "04-replay",
+      "source": "iphone/exports/阿拉伯文/04-replay-ar.png",
+      "sourceSha256": "b33f69b47bbea9ead6188d166d946ecf03e5cc3dac7e0c8f6bf2808f1ffcb114",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/ar/02.jpg",
+      "outputSha256": "cdc64451e92335115a2e905c450e3bb550350f512783947c0afc1bbacf71d19e",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 123086
+    },
+    {
+      "platform": "iphone",
+      "locale": "ar",
+      "theme": "06-summary-export",
+      "source": "iphone/exports/阿拉伯文/06-summary-export-ar.png",
+      "sourceSha256": "937e8215cdffe8e0295d1a3c5536193ed8b8f48317daa103ace769d254fd4aa2",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/ar/03.jpg",
+      "outputSha256": "ad019bcaa541dbbe9e0e66aa5347564317fe7efdb3a20570e4624540bc250361",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 93802
+    },
+    {
+      "platform": "ipad",
+      "locale": "ar",
+      "theme": "02-transcript",
+      "source": "wide/ipad/exports/阿拉伯文/02-transcript.png",
+      "sourceSha256": "4777ec22c1eca6e554f4b07b2fedab92137e378ff869b14f6d93541c327bac00",
+      "sourceDimensions": [
+        2752,
+        2064
+      ],
+      "output": "ipad/ar/01.jpg",
+      "outputSha256": "f12304d282efbb928c37f0595b129d82d1011260be60568dade6ff027950d242",
+      "outputDimensions": [
+        1032,
+        774
+      ],
+      "outputBytes": 84916
+    },
+    {
+      "platform": "watch",
+      "locale": "ar",
+      "theme": "02-start",
+      "source": "watch/watch/exports/ar/02-start.png",
+      "sourceSha256": "2b1df9a30e7bf591eca00c0607f5fca8d8c29ce7716464d1759052e5de6941e6",
+      "sourceDimensions": [
+        1248,
+        1488
+      ],
+      "output": "watch/ar/01.jpg",
+      "outputSha256": "fd3526aee47297d9dca4a00a40aa8b2aec2d6a34b5803e05c03ad3c5a6acd182",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 40389
+    },
+    {
+      "platform": "iphone",
+      "locale": "hi",
+      "theme": "02-transcript",
+      "source": "iphone/exports/印地文/02-transcript-hi.png",
+      "sourceSha256": "68b71cc5858084b80b4a866b71ea05b462be4ddccd44a6c303e128e8144a11ff",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/hi/01.jpg",
+      "outputSha256": "b36e61c60dcaa907046f0927830436fe76957c34e6909ea0433920d17413e001",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 157682
+    },
+    {
+      "platform": "iphone",
+      "locale": "hi",
+      "theme": "04-replay",
+      "source": "iphone/exports/印地文/04-replay-hi.png",
+      "sourceSha256": "3a52cf47609d714e496e5dbc5bddb907bcd649707ac352cc918a865d163007d8",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/hi/02.jpg",
+      "outputSha256": "7bfba2c3e3a84f57f6da2fccd8e3e2e5283f036fc3763f12ad8629737e823306",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 133519
+    },
+    {
+      "platform": "iphone",
+      "locale": "hi",
+      "theme": "06-summary-export",
+      "source": "iphone/exports/印地文/06-summary-export-hi.png",
+      "sourceSha256": "a2bcc37af9a19495a4e672794f6fd1354ae4e92912f7656dab1f2d8740cedf01",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/hi/03.jpg",
+      "outputSha256": "8bfa2cf4887acb4673432946bf6c69c4644754976869b4afea4074f0321e03bd",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 139392
+    },
+    {
+      "platform": "ipad",
+      "locale": "hi",
+      "theme": "02-transcript",
+      "source": "wide/ipad/exports/印地文/02-transcript.png",
+      "sourceSha256": "3730c1e6d8bb2866456071b0a97fdc3b9bf1f38da22a4b57a4b4652b747c86c7",
+      "sourceDimensions": [
+        2752,
+        2064
+      ],
+      "output": "ipad/hi/01.jpg",
+      "outputSha256": "e635d8e3d9c63bb0805c4e5f4f5e7f4943082dba95c73239b561df3d29c5dc16",
+      "outputDimensions": [
+        1032,
+        774
+      ],
+      "outputBytes": 91279
+    },
+    {
+      "platform": "watch",
+      "locale": "hi",
+      "theme": "02-start",
+      "source": "watch/watch/exports/hi/02-start.png",
+      "sourceSha256": "91be4c1bca7c683f58153661233f9cf1900b34187bac952ca4216b86b225a763",
+      "sourceDimensions": [
+        1248,
+        1488
+      ],
+      "output": "watch/hi/01.jpg",
+      "outputSha256": "290a241b356a2eb731bae4c88d6b4580e751b7522f1eecb10735e6ab4958f9fb",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 41364
+    },
+    {
+      "platform": "iphone",
+      "locale": "id",
+      "theme": "02-transcript",
+      "source": "iphone/exports/印尼文/02-transcript-id.png",
+      "sourceSha256": "8610e85360370a73a4c62afa2df60abf147b1cc99f321f1e88bbdafb477f1d57",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/id/01.jpg",
+      "outputSha256": "e099fbe7eeddaaa2ceb277d691b240e3fd3a2ce75ad2675c93dd283d51b2658d",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 174916
+    },
+    {
+      "platform": "iphone",
+      "locale": "id",
+      "theme": "04-replay",
+      "source": "iphone/exports/印尼文/04-replay-id.png",
+      "sourceSha256": "4045b52a52856793f6bb18ba0948e76fad531defdb50fe57295c41e20226e961",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/id/02.jpg",
+      "outputSha256": "d388659ba3e6e4f45f4cdffac17685457e085eb9950f2ea34f4ae6f84e7b25c2",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 142821
+    },
+    {
+      "platform": "iphone",
+      "locale": "id",
+      "theme": "06-summary-export",
+      "source": "iphone/exports/印尼文/06-summary-export-id.png",
+      "sourceSha256": "082d52ee80dbedea5342a89cdfcd9e3455ab3fa9cff0e48a3b26ee0e3cf542bb",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "iphone/id/03.jpg",
+      "outputSha256": "b807f12d8d51e5f3b56b54b62b61ea40102ff58ec129a359ebd2a9baf89215c3",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 161870
+    },
+    {
+      "platform": "ipad",
+      "locale": "id",
+      "theme": "02-transcript",
+      "source": "wide/ipad/exports/印尼文/02-transcript.png",
+      "sourceSha256": "1f963cf0e4292bc29b292f9ee8ac9b5c836d004617ca5b2eaf67726b3cb081ce",
+      "sourceDimensions": [
+        2752,
+        2064
+      ],
+      "output": "ipad/id/01.jpg",
+      "outputSha256": "dc163fd6c48a3ebf95c0274959080a0df28e9e78e391e9dc808a321b2ee4a8b8",
+      "outputDimensions": [
+        1032,
+        774
+      ],
+      "outputBytes": 98400
+    },
+    {
+      "platform": "watch",
+      "locale": "id",
+      "theme": "02-start",
+      "source": "watch/watch/exports/id/02-start.png",
+      "sourceSha256": "14e2c1eb4f9ad7e3fafa89b507d6a6bc4454bcc4564c182b96dde062d0769125",
+      "sourceDimensions": [
+        1248,
+        1488
+      ],
+      "output": "watch/id/01.jpg",
+      "outputSha256": "ed043665588fbd953e7d01b24c386d0c8abd1e59023423118e601511bb46c03c",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 45778
+    }
+  ]
+}

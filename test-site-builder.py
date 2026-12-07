@@ -61,10 +61,17 @@ class BuilderRegressionTests(unittest.TestCase):
         self.assertEqual(set(topic['text']), set(builder.LOCALES))
         self.assertEqual(set(topic['sources']), set(builder.LOCALES))
 
-    def test_current_ios_trial_keeps_seven_days_and_mac_keeps_twenty_uses(self):
+    def test_current_trials_are_seven_days_on_ios_and_mac(self):
         outputs = builder.build_outputs(self.config, self.tables)
         facts = json.loads(outputs['app-facts.json'])
-        self.assertEqual(facts['trialPolicies']['mac'], {'model': 'usage', 'uses': 20})
+        mac = facts['trialPolicies']['mac']
+        self.assertEqual(mac['model'], 'optional-timed')
+        self.assertEqual((mac['days'], mac['hours']), (7, 168))
+        self.assertFalse(mac['autoCharge'])
+        self.assertFalse(mac['restartsOnRestore'])
+        self.assertTrue(mac['legacyPerUseCountsRemain'])
+        self.assertEqual(mac['legacyPerUseCap'], 20)
+        self.assertNotIn('uses', mac)
         trial = facts['trialPolicies']['ios']
         self.assertEqual(trial['model'], 'optional-timed')
         self.assertEqual((trial['days'], trial['hours']), (7, 168))
