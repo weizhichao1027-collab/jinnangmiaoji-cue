@@ -1,7 +1,7 @@
 {
   "baseUrl": "https://weizhichao1027-collab.github.io/jinnangmiaoji-cue/",
   "basePath": "/jinnangmiaoji-cue/",
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "assetVersion": "20261207-release",
   "screenshotRoots": {
     "mac": "shots/release-20261114",
@@ -13,7 +13,7 @@
   "supportEmail": "281916057@qq.com",
   "platforms": {
     "mac": {
-      "version": "1.2.4",
+      "version": "1.2.5",
       "operatingSystem": "macOS 14.0 or later",
       "architectures": [
         "Apple Silicon",
@@ -23,7 +23,7 @@
       "status": "released"
     },
     "iphone": {
-      "version": "1.1.4",
+      "version": "1.1.5",
       "operatingSystem": "iOS 17.0 or later, iPadOS 17.0 or later",
       "requirements": "iOS 17+ · iPadOS 17+",
       "devices": [
@@ -31,7 +31,7 @@
         "iPad"
       ],
       "watchCompanion": {
-        "version": "1.1.4",
+        "version": "1.1.5",
         "operatingSystem": "watchOS 10.0 or later",
         "requirements": "watchOS 10+",
         "requiresPairedIPhone": true,

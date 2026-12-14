@@ -36,4 +36,4 @@ Readable body text, WCAG AA text contrast, visible keyboard focus, 44px navigati
 
 ## Source of context
 
-Existing README, i18n copy and CSS; public App Store lookup on 2026-12-07 for iPhone, iPad and Watch 1.1.4 and Mac 1.2.4, the shipped 1.1.4 privacy usage strings, and the approved store release notes. Apple Watch recording uses a paired iPhone. This is an update to the established website for the live App Store releases.
+Existing README, i18n copy and CSS; public App Store lookup on 2026-12-14 for iPhone, iPad and Watch 1.1.5 and Mac 1.2.5, the shipped notification and 200 MB cloud-transcription strings, and the approved store release notes. Apple Watch recording uses a paired iPhone. This is an update to the established website for the live App Store releases.
