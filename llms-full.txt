@@ -518,14 +518,6 @@ Check the credentials, model availability, endpoint and network. For a local or 
 
 Read the corresponding [English](https://weizhichao1027-collab.github.io/jinnangmiaoji-cue/en/support.html#provider-errors) and [简体中文](https://weizhichao1027-collab.github.io/jinnangmiaoji-cue/support.html#provider-errors) sections.
 
-## Does live translation use a trial?
-
-iPhone · iPad (iOS 1.1.5) — Basic features are free. Claim one optional 7-day Pro trial with no automatic charge when it ends. Mac can claim one 7-day Pro trial. It runs for 168 consecutive hours from a successful claim and does not auto-charge when it ends. Restoring purchases keeps the original start time. If this Apple Account already claimed the trial on iPhone, Mac treats that claim as used. Unused counts from the earlier per-use trial remain, and the 7-day trial does not consume them. Continued access is then a one-time purchase. AI and cloud transcription require your own API. Provider fees are separate. The app supplies no keys or credits.
-
-iPhone · iPad (iOS 1.1.5) — 基础功能免费。专业版可主动领取一次 7 天体验，到期不会自动扣款。 Mac 可领取一次 7 天体验，从成功领取起连续 168 小时，到期不自动扣款。恢复购买沿用原来的开始时间。同一 Apple 账户在 iPhone 上领过，Mac 也算已经领过。用过按次试用的，剩余次数还在，这 7 天不扣这些次数。之后一次买断。 AI 和云端转写需自备 API，服务商费用另计。应用不提供密钥或调用额度。
-
-Read the corresponding [English](https://weizhichao1027-collab.github.io/jinnangmiaoji-cue/en/support.html#translation) and [简体中文](https://weizhichao1027-collab.github.io/jinnangmiaoji-cue/support.html#translation) sections.
-
 ## Recording behavior on iPhone and Mac
 
 User-started iPhone and Watch audio recordings can continue in the background or with the screen locked. Stop and save to finish. Live dictation stops when you leave its screen. On Mac, start and stop from the window, menu bar or Option-Shift-D. Command-Shift-P pauses or resumes. Quitting stops capture. Obtain any required recording consent. Transcription and summary of a saved recording finish the step already in progress after you leave the app or lock the screen.
