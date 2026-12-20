@@ -23,7 +23,7 @@
       "status": "released"
     },
     "iphone": {
-      "version": "1.1.5",
+      "version": "1.1.6",
       "operatingSystem": "iOS 17.0 or later, iPadOS 17.0 or later",
       "requirements": "iOS 17+ · iPadOS 17+",
       "devices": [
@@ -31,7 +31,7 @@
         "iPad"
       ],
       "watchCompanion": {
-        "version": "1.1.5",
+        "version": "1.1.6",
         "operatingSystem": "watchOS 10.0 or later",
         "requirements": "watchOS 10+",
         "requiresPairedIPhone": true,
