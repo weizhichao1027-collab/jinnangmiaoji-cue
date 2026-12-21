@@ -1,0 +1,1183 @@
+{
+  "schemaVersion": 1,
+  "releaseDate": "2026-12-21",
+  "storeVersion": "iOS 1.1.7",
+  "sourceRoot": "docs/designs/store-previews-2026-12-20",
+  "keptMacScreenshots": "shots/release-20261114/mac",
+  "generator": "build-shots-20261220.py (sips)",
+  "imageCount": 65,
+  "totalBytes": 8888032,
+  "evidenceStatement": "13 locales x (3 iPhone + 1 iPad + 1 Watch) from the approved 1.1.7 store previews",
+  "images": [
+    {
+      "platform": "iphone",
+      "locale": "en",
+      "theme": "01",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/en/01-01-watch.png",
+      "sourceSha256": "4936fdda169f75f5c91cb887f839319d0c7e6184e24de9fa137675c3836d767f",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/en/01.jpg",
+      "outputSha256": "f11b09f767ffab7dd4603b5967e359b54aed8a725fcdc4b643f1917f9e6d80d0",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 154150
+    },
+    {
+      "platform": "iphone",
+      "locale": "en",
+      "theme": "04-replay",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/en/05-04-replay.png",
+      "sourceSha256": "5f721366ae99e64b9d00ef57677e0ee4221b9b7e2d43b71c0aea7057222fb5e7",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/en/02.jpg",
+      "outputSha256": "f3f8a3660f153c885a62e3391a92fcf94889cf55ca6ddd50e90144419eb21624",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 146020
+    },
+    {
+      "platform": "iphone",
+      "locale": "en",
+      "theme": "06-summary-export",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/en/04-06-summary-export.png",
+      "sourceSha256": "4303cf490f26c43cf5accd78308f3d1b7b908a508c8a43266a7a7f46069a650c",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/en/03.jpg",
+      "outputSha256": "02236bf8830e951636e02ec97acb6eaa1da3a5c7f647616e13fa1d43c328da8c",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 175100
+    },
+    {
+      "platform": "ipad",
+      "locale": "en",
+      "theme": "02-transcript",
+      "source": "docs/designs/store-previews-2026-12-20/ipad/exports/en/02-02-transcript.png",
+      "sourceSha256": "2dd71eafcfddec0bc508f96382170929ce92afe7e449bd68c76a109db0402749",
+      "sourceDimensions": [
+        2064,
+        2752
+      ],
+      "output": "shots/release-20261220/ipad/en/01.jpg",
+      "outputSha256": "eb35648cfe4a532676eb08769153091ed05419587477d7f5ead3b7f7962e4241",
+      "outputDimensions": [
+        1032,
+        1376
+      ],
+      "outputBytes": 176280
+    },
+    {
+      "platform": "watch",
+      "locale": "en",
+      "theme": "02-start",
+      "source": "docs/designs/store-previews-2026-12-20/watch/exports/en/02-start.png",
+      "sourceSha256": "32c97c2abe843786961955fd65349a22fbd73c63364a3e3d6cc760799b5a99de",
+      "sourceDimensions": [
+        416,
+        496
+      ],
+      "output": "shots/release-20261220/watch/en/01.jpg",
+      "outputSha256": "e78065165ff48cb0eb130d1208cc621de444c10bc1a65dec33257d723acc8dc8",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 43613
+    },
+    {
+      "platform": "iphone",
+      "locale": "zh-Hans",
+      "theme": "01",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/zh-Hans/01-01-watch.png",
+      "sourceSha256": "6cf84fb1c907bc7c0dea598af9ac6f0ce215091f860cda0f03a92d490c4c1978",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/zh-Hans/01.jpg",
+      "outputSha256": "d55cf8689506049cb56e86257b0564739221cb82be9ba4c459b38c2803eba472",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 153162
+    },
+    {
+      "platform": "iphone",
+      "locale": "zh-Hans",
+      "theme": "04-replay",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/zh-Hans/05-04-replay.png",
+      "sourceSha256": "edc18aa436aafb1b1454b0430d2f668cdff1e67d4860bab6372f4a0bfadd2e1b",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/zh-Hans/02.jpg",
+      "outputSha256": "795fa7596ed043cc57a6c7f7d3b79f2bb30a0a9f3792f8a60158959ccf6598be",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 139557
+    },
+    {
+      "platform": "iphone",
+      "locale": "zh-Hans",
+      "theme": "06-summary-export",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/zh-Hans/04-06-summary-export.png",
+      "sourceSha256": "063d471f8a3f0ea987b83331469ffcbf0d95048f0614590965ca730475a85ad6",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/zh-Hans/03.jpg",
+      "outputSha256": "e598dd9da5df6586edbf6222e58038301d89a34e433e52af0fe302c85cc78d3d",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 162507
+    },
+    {
+      "platform": "ipad",
+      "locale": "zh-Hans",
+      "theme": "02-transcript",
+      "source": "docs/designs/store-previews-2026-12-20/ipad/exports/zh-Hans/02-02-transcript.png",
+      "sourceSha256": "8f1fa607a6e2328187fe8a9eec858005f2b78d668f49e632d5b7ee66aea1eb1d",
+      "sourceDimensions": [
+        2064,
+        2752
+      ],
+      "output": "shots/release-20261220/ipad/zh-Hans/01.jpg",
+      "outputSha256": "7d966b05c2742c818d883b4e7d6eb883556a0dd3e4e888903bed10be03718f91",
+      "outputDimensions": [
+        1032,
+        1376
+      ],
+      "outputBytes": 170039
+    },
+    {
+      "platform": "watch",
+      "locale": "zh-Hans",
+      "theme": "02-start",
+      "source": "docs/designs/store-previews-2026-12-20/watch/exports/zh-Hans/02-start.png",
+      "sourceSha256": "a012c0d89c3f29ee31f9fd3480a0a10ea4a81751486b876cabce996c64e63814",
+      "sourceDimensions": [
+        416,
+        496
+      ],
+      "output": "shots/release-20261220/watch/zh-Hans/01.jpg",
+      "outputSha256": "02d87720d91bb2ff4a03d6fa4c37ad28a85e61e5230b358471a4fb864f7eac9b",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 39526
+    },
+    {
+      "platform": "iphone",
+      "locale": "zh-Hant",
+      "theme": "01",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/zh-Hant/01-01-watch.png",
+      "sourceSha256": "825d8b602a33c44356e713f25de5c5eb5596a154d62245d326d46b72add8bbba",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/zh-Hant/01.jpg",
+      "outputSha256": "c93d92680072086f25bfcac739769b319d147ecb66426448b06cf5edaceff11e",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 154632
+    },
+    {
+      "platform": "iphone",
+      "locale": "zh-Hant",
+      "theme": "04-replay",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/zh-Hant/05-04-replay.png",
+      "sourceSha256": "6e1c4324b2e35b6a2e7e897540d9e71293c15bda65bdce8dce13a226b49f7646",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/zh-Hant/02.jpg",
+      "outputSha256": "5e3d5fc3931b89cf4b4d716ba14d8664db2a6ed42dda1c39d4202b4408ee1e3e",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 142436
+    },
+    {
+      "platform": "iphone",
+      "locale": "zh-Hant",
+      "theme": "06-summary-export",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/zh-Hant/04-06-summary-export.png",
+      "sourceSha256": "ffd976b39e284d146dc498de3d873e295ecd1efe6d76bef465440473e8cfc755",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/zh-Hant/03.jpg",
+      "outputSha256": "69dfc8e67643cceff39500aef53e4375306c8cd98b3201b6588e5383a89a358b",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 163896
+    },
+    {
+      "platform": "ipad",
+      "locale": "zh-Hant",
+      "theme": "02-transcript",
+      "source": "docs/designs/store-previews-2026-12-20/ipad/exports/zh-Hant/02-02-transcript.png",
+      "sourceSha256": "e2df3b553f09ed7a895128f1201b6c031123a7b1a063e1b0d543aef4c71f9492",
+      "sourceDimensions": [
+        2064,
+        2752
+      ],
+      "output": "shots/release-20261220/ipad/zh-Hant/01.jpg",
+      "outputSha256": "7d36fe26d8cecfabd45578843a89ce9b6760f45ea8cc6891e6d3bafe650248bc",
+      "outputDimensions": [
+        1032,
+        1376
+      ],
+      "outputBytes": 173495
+    },
+    {
+      "platform": "watch",
+      "locale": "zh-Hant",
+      "theme": "02-start",
+      "source": "docs/designs/store-previews-2026-12-20/watch/exports/zh-Hant/02-start.png",
+      "sourceSha256": "c308209b0f843154be91a8f7e5a68672294adeeb43802df5a88df854f4a3c86e",
+      "sourceDimensions": [
+        416,
+        496
+      ],
+      "output": "shots/release-20261220/watch/zh-Hant/01.jpg",
+      "outputSha256": "ea89eb5c8029d9592485099afcb1564d58a17a3a3cda1cef1cb6f8922e0fe016",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 39893
+    },
+    {
+      "platform": "iphone",
+      "locale": "ja",
+      "theme": "01",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/ja/01-01-watch.png",
+      "sourceSha256": "427961ac034a0344e0ac95aef9b9159ab077e764f12084d746b853704567ba7e",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/ja/01.jpg",
+      "outputSha256": "e686b7b4f16b94f872062ad98de3d7326ee6309a64fe64e435c3fb3ca072a312",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 152653
+    },
+    {
+      "platform": "iphone",
+      "locale": "ja",
+      "theme": "04-replay",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/ja/05-04-replay.png",
+      "sourceSha256": "1180f028169a53099875382d24cfef7464685090840f7020d77314c22f20a10a",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/ja/02.jpg",
+      "outputSha256": "1b3045604ae9c95ccb99c7e7ef1773092d9e4189f63e1e73c2391a2079bb38f1",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 140158
+    },
+    {
+      "platform": "iphone",
+      "locale": "ja",
+      "theme": "06-summary-export",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/ja/04-06-summary-export.png",
+      "sourceSha256": "ae9172b163ad87d7ea920431a43394aaeecbd361f3f0ce9826fff933c2f9e1e2",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/ja/03.jpg",
+      "outputSha256": "2d83e0bf5c64ffd9974e93788828d87878926453a49b5e0b26d3a223a5c34767",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 165586
+    },
+    {
+      "platform": "ipad",
+      "locale": "ja",
+      "theme": "02-transcript",
+      "source": "docs/designs/store-previews-2026-12-20/ipad/exports/ja/02-02-transcript.png",
+      "sourceSha256": "ef6d84933004c40906180c9a01b5590cc2a1a5e72bb7f766279ea54cd750dd73",
+      "sourceDimensions": [
+        2064,
+        2752
+      ],
+      "output": "shots/release-20261220/ipad/ja/01.jpg",
+      "outputSha256": "169a7dba99b8659ed1d3f33b39fa102f7d039197cad11a535f6c735f5caee911",
+      "outputDimensions": [
+        1032,
+        1376
+      ],
+      "outputBytes": 181045
+    },
+    {
+      "platform": "watch",
+      "locale": "ja",
+      "theme": "02-start",
+      "source": "docs/designs/store-previews-2026-12-20/watch/exports/ja/02-start.png",
+      "sourceSha256": "1059b4a7fad4b6e2dd6b1a91078633026c226f4a4a18241d5a544168d05f168f",
+      "sourceDimensions": [
+        416,
+        496
+      ],
+      "output": "shots/release-20261220/watch/ja/01.jpg",
+      "outputSha256": "500e835739a867ab19e93b44a47f68584540d8b689ec547c6aefea38657092f8",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 41356
+    },
+    {
+      "platform": "iphone",
+      "locale": "ko",
+      "theme": "01",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/ko/01-01-watch.png",
+      "sourceSha256": "f8f58a18893e4760f3cc7e8fe4aa097653bb5b3a7bcda8658879af5c271cca8f",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/ko/01.jpg",
+      "outputSha256": "f6e11e30950d1a03a8d6a2bbf5630be314db4741bf882ac1d0ba22bf7c331a99",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 142529
+    },
+    {
+      "platform": "iphone",
+      "locale": "ko",
+      "theme": "04-replay",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/ko/05-04-replay.png",
+      "sourceSha256": "c46ddd65d47a8c0e6d00596694f245308ede4525a92b66e060bf683017fc6c76",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/ko/02.jpg",
+      "outputSha256": "e4bdd934fc18cbcb391eac66b3064a28b29caeec559ba3f6fa81b664eb5f78d6",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 137179
+    },
+    {
+      "platform": "iphone",
+      "locale": "ko",
+      "theme": "06-summary-export",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/ko/04-06-summary-export.png",
+      "sourceSha256": "570ef30289d3da03fbc0d27381d177efe0b9769059388cd3f4556316f9d6cb81",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/ko/03.jpg",
+      "outputSha256": "e65e9ad4f1d2a049007171a08df6bc24dfe221f15952275e40a4c8c2af9514a7",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 162784
+    },
+    {
+      "platform": "ipad",
+      "locale": "ko",
+      "theme": "02-transcript",
+      "source": "docs/designs/store-previews-2026-12-20/ipad/exports/ko/02-02-transcript.png",
+      "sourceSha256": "70e506f4dfa67af7cccbc50219f63e19350e508f63a6029045293240ae80b448",
+      "sourceDimensions": [
+        2064,
+        2752
+      ],
+      "output": "shots/release-20261220/ipad/ko/01.jpg",
+      "outputSha256": "831c7119f9ed07cd4669d4329f745f78002ec05efd6c29312ffadddda6e02cbb",
+      "outputDimensions": [
+        1032,
+        1376
+      ],
+      "outputBytes": 166175
+    },
+    {
+      "platform": "watch",
+      "locale": "ko",
+      "theme": "02-start",
+      "source": "docs/designs/store-previews-2026-12-20/watch/exports/ko/02-start.png",
+      "sourceSha256": "215eec88dc41a03c5ba29dde2902c88c039b8d172c4292206ec8213b60f83610",
+      "sourceDimensions": [
+        416,
+        496
+      ],
+      "output": "shots/release-20261220/watch/ko/01.jpg",
+      "outputSha256": "b126523e8c3defc6faa365574b75f1012f6250729cfc8e302e0d7c1c69aa48e3",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 38795
+    },
+    {
+      "platform": "iphone",
+      "locale": "es",
+      "theme": "01",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/es/01-01-watch.png",
+      "sourceSha256": "d3179733d328a137190769d8938f396a826895405aac066ca0cf2765d3148036",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/es/01.jpg",
+      "outputSha256": "348b6c2ca240eeeb93690ed2782726265abf9e0ed50cdd1063953b6d7d6c8e11",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 160246
+    },
+    {
+      "platform": "iphone",
+      "locale": "es",
+      "theme": "04-replay",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/es/05-04-replay.png",
+      "sourceSha256": "cf8a6cdaf050420673911cec0b3741d8fd13cbd5e72e110a68efd5e96ff26ef1",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/es/02.jpg",
+      "outputSha256": "1628c2f2799cb5b1e7205d74e03625ad6376613a595bcbc8611b2834b72bdf1e",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 152836
+    },
+    {
+      "platform": "iphone",
+      "locale": "es",
+      "theme": "06-summary-export",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/es/04-06-summary-export.png",
+      "sourceSha256": "f2f629b886597854f6efc9e5d4a42c342712a712244b1efe9c048995a416827f",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/es/03.jpg",
+      "outputSha256": "77c9dcdbdf0d7ba650ee0ba99b426bef174b825d199db7e3a060e8aff932b5f7",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 187312
+    },
+    {
+      "platform": "ipad",
+      "locale": "es",
+      "theme": "02-transcript",
+      "source": "docs/designs/store-previews-2026-12-20/ipad/exports/es/02-02-transcript.png",
+      "sourceSha256": "9fb96daaa85dbbac6eaa3359514328392dcfbabcd6f57cb3491792341fcc11ae",
+      "sourceDimensions": [
+        2064,
+        2752
+      ],
+      "output": "shots/release-20261220/ipad/es/01.jpg",
+      "outputSha256": "7d9a8b3cdc0fc6f032501a3a82eef0f00c9190383d0019390113baf4c2c63eed",
+      "outputDimensions": [
+        1032,
+        1376
+      ],
+      "outputBytes": 181344
+    },
+    {
+      "platform": "watch",
+      "locale": "es",
+      "theme": "02-start",
+      "source": "docs/designs/store-previews-2026-12-20/watch/exports/es/02-start.png",
+      "sourceSha256": "bd7671a8fa1ae5d18bc2ec7fac66f5847d00c8dc54d68cfa6d73b4421a766e5f",
+      "sourceDimensions": [
+        416,
+        496
+      ],
+      "output": "shots/release-20261220/watch/es/01.jpg",
+      "outputSha256": "223d5161d4cb6544d8e92a339827b820c3bbf891974d300b561ff7362ae256bb",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 44688
+    },
+    {
+      "platform": "iphone",
+      "locale": "fr",
+      "theme": "01",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/fr/01-01-watch.png",
+      "sourceSha256": "e13fe73fa8a9246a0a4ae5280701435b09583c193c38e9fb75070e29dcfe9fe0",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/fr/01.jpg",
+      "outputSha256": "7abd74ccdcde898894389690fd367d29a243958f7846da5cc353bcf18b3379f9",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 158294
+    },
+    {
+      "platform": "iphone",
+      "locale": "fr",
+      "theme": "04-replay",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/fr/05-04-replay.png",
+      "sourceSha256": "076366421eb00120928a6456dff1bd7f087113a4072f94c09270843269adde53",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/fr/02.jpg",
+      "outputSha256": "b9f618e15322001d71ae7efbe4da291b8a7c57635abbbddd2bee4aa38f5732de",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 150291
+    },
+    {
+      "platform": "iphone",
+      "locale": "fr",
+      "theme": "06-summary-export",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/fr/04-06-summary-export.png",
+      "sourceSha256": "0f253c43ae1181d33c08dc6d5092073fb4b4d3acf6743b7b81d3385e7a45d10c",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/fr/03.jpg",
+      "outputSha256": "9e91679b5320fee33b8efb459254f7c64d342368ecad5c24b6ee6243f13abe97",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 185296
+    },
+    {
+      "platform": "ipad",
+      "locale": "fr",
+      "theme": "02-transcript",
+      "source": "docs/designs/store-previews-2026-12-20/ipad/exports/fr/02-02-transcript.png",
+      "sourceSha256": "f7836af9a35049fc84936976bdbab870ef80c68dc1c52761e4114db1286bb6f9",
+      "sourceDimensions": [
+        2064,
+        2752
+      ],
+      "output": "shots/release-20261220/ipad/fr/01.jpg",
+      "outputSha256": "a4e9e01d44ce1138d20b058827678a2ac79c65ed467701478b0efd68a52e13f3",
+      "outputDimensions": [
+        1032,
+        1376
+      ],
+      "outputBytes": 177440
+    },
+    {
+      "platform": "watch",
+      "locale": "fr",
+      "theme": "02-start",
+      "source": "docs/designs/store-previews-2026-12-20/watch/exports/fr/02-start.png",
+      "sourceSha256": "df18757330a39e30585738673d156a0b6e30a3815ee6366c7a9c8baf059daa33",
+      "sourceDimensions": [
+        416,
+        496
+      ],
+      "output": "shots/release-20261220/watch/fr/01.jpg",
+      "outputSha256": "9bf619aae29e7954cd677428d3ae71cd9ebe43a4ebdf548f4ab648c05baf77e0",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 42392
+    },
+    {
+      "platform": "iphone",
+      "locale": "de",
+      "theme": "01",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/de/01-01-watch.png",
+      "sourceSha256": "0600fd21ede648ed5f556aaafe4c173405b0bf7874cec6b5b9ace767a4b6769b",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/de/01.jpg",
+      "outputSha256": "c6c89053addfa3755b5939bb5153673d5d2d40acc7a55e0252a538a2bd40c1c1",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 166936
+    },
+    {
+      "platform": "iphone",
+      "locale": "de",
+      "theme": "04-replay",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/de/05-04-replay.png",
+      "sourceSha256": "47b8ebcd31f21a4e57bb365a49cfae9c2841b054ae984f25bc37059b5acf5745",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/de/02.jpg",
+      "outputSha256": "1d7b0b1c63be26359218a00785aeef585bf29e2d1c0ea8864aaf085b0662914e",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 157261
+    },
+    {
+      "platform": "iphone",
+      "locale": "de",
+      "theme": "06-summary-export",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/de/04-06-summary-export.png",
+      "sourceSha256": "9c97e127c7b7308964da9b882e2ab3a23becf41b3e39242db83dca9749d5a12b",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/de/03.jpg",
+      "outputSha256": "d9b9ea05a069715e2f08e22fbebc71deb13ed54e29bf948f66ea2fa11c8c86da",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 180666
+    },
+    {
+      "platform": "ipad",
+      "locale": "de",
+      "theme": "02-transcript",
+      "source": "docs/designs/store-previews-2026-12-20/ipad/exports/de/02-02-transcript.png",
+      "sourceSha256": "45768df6db700a6ef84e40e3434fc47df5708f056d37ca157cd246a85cc7ffbf",
+      "sourceDimensions": [
+        2064,
+        2752
+      ],
+      "output": "shots/release-20261220/ipad/de/01.jpg",
+      "outputSha256": "63a34a6ab909d42d2d6bd71de47f736356c16bfeb46627cab20c2064bfd02eda",
+      "outputDimensions": [
+        1032,
+        1376
+      ],
+      "outputBytes": 175947
+    },
+    {
+      "platform": "watch",
+      "locale": "de",
+      "theme": "02-start",
+      "source": "docs/designs/store-previews-2026-12-20/watch/exports/de/02-start.png",
+      "sourceSha256": "ffa2cf86762d53f8267cf3908170ff1ac4ad681007c60d847dc829a9678e67a5",
+      "sourceDimensions": [
+        416,
+        496
+      ],
+      "output": "shots/release-20261220/watch/de/01.jpg",
+      "outputSha256": "4df467d3e7383f8e6e58c06fbd41dd4da235b3bf32b83560f98dd1fdbd9e6efc",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 41905
+    },
+    {
+      "platform": "iphone",
+      "locale": "pt-BR",
+      "theme": "01",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/pt-BR/01-01-watch.png",
+      "sourceSha256": "779c3b6a55646b0b249ae03995bb10cc2e9b88d32c45734cb3ba30aa6ecb0956",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/pt-BR/01.jpg",
+      "outputSha256": "dee04802af42a8421f74fa7fc9d2c309307e777c19044d685a62f84544c508e4",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 159392
+    },
+    {
+      "platform": "iphone",
+      "locale": "pt-BR",
+      "theme": "04-replay",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/pt-BR/05-04-replay.png",
+      "sourceSha256": "8029c89337dce37d84d9f1a91395a34b50cffd8f2175bf94f3e2863dfab68926",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/pt-BR/02.jpg",
+      "outputSha256": "06b7b712e8dc0991410caaba499525426cbcd739450c30bb8b35bab37b9a5719",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 147017
+    },
+    {
+      "platform": "iphone",
+      "locale": "pt-BR",
+      "theme": "06-summary-export",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/pt-BR/04-06-summary-export.png",
+      "sourceSha256": "c12c2b8ca177d0fe9ff1e143a40567dde70185b4feb4ec6cb9559c01874d3e4d",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/pt-BR/03.jpg",
+      "outputSha256": "d23a82249d500a3878c465294775c5e71eab7f7b8543f8bb9ebf35502b12b365",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 177798
+    },
+    {
+      "platform": "ipad",
+      "locale": "pt-BR",
+      "theme": "02-transcript",
+      "source": "docs/designs/store-previews-2026-12-20/ipad/exports/pt-BR/02-02-transcript.png",
+      "sourceSha256": "55baefffdc769daf0ed4ac313a9c8316704c0e12ca8fd89669fddbea79f90c63",
+      "sourceDimensions": [
+        2064,
+        2752
+      ],
+      "output": "shots/release-20261220/ipad/pt-BR/01.jpg",
+      "outputSha256": "ee4730e4c6617757e97a57641abf2c4ed774bb89a81c807278e20b2789ba87f7",
+      "outputDimensions": [
+        1032,
+        1376
+      ],
+      "outputBytes": 176652
+    },
+    {
+      "platform": "watch",
+      "locale": "pt-BR",
+      "theme": "02-start",
+      "source": "docs/designs/store-previews-2026-12-20/watch/exports/pt-BR/02-start.png",
+      "sourceSha256": "0de872c43970522637d03fd986ed937f4e45a2427a218feb9540e29c6866690d",
+      "sourceDimensions": [
+        416,
+        496
+      ],
+      "output": "shots/release-20261220/watch/pt-BR/01.jpg",
+      "outputSha256": "395b9449bc53f4abef9542b115889e8a111395047b60e6cc25bc94ce369b064a",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 42428
+    },
+    {
+      "platform": "iphone",
+      "locale": "ru",
+      "theme": "01",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/ru/01-01-watch.png",
+      "sourceSha256": "7d0f63ca376d97c4c6399503c127b8e1430ed5a96eb7c001b2dec2ca79464a2a",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/ru/01.jpg",
+      "outputSha256": "ccf24c35025b1354bae717bf987c89a153066cf244395837505da5a9898436ac",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 159463
+    },
+    {
+      "platform": "iphone",
+      "locale": "ru",
+      "theme": "04-replay",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/ru/05-04-replay.png",
+      "sourceSha256": "06bbef20ab5ac2dfb4b6e227294a9aabd61c4b54937c926ef9c6d5a120560b48",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/ru/02.jpg",
+      "outputSha256": "08c9a0d99f78df6a27e0426cbb5007733705d3aa58c39fb6dc418199b08464db",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 150681
+    },
+    {
+      "platform": "iphone",
+      "locale": "ru",
+      "theme": "06-summary-export",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/ru/04-06-summary-export.png",
+      "sourceSha256": "795129c90bcbf89eb35614b2763d9089ace8982bc57af189db2b2ed2e3907996",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/ru/03.jpg",
+      "outputSha256": "835e90532d255af121c57a3c3ba99e5ddb5aa233b1849408eb885cdfaafcb2d5",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 178913
+    },
+    {
+      "platform": "ipad",
+      "locale": "ru",
+      "theme": "02-transcript",
+      "source": "docs/designs/store-previews-2026-12-20/ipad/exports/ru/02-02-transcript.png",
+      "sourceSha256": "56c316f0ead197ab286ae5598686d47de05a1aca5c569dbb3ab0e2e07552a889",
+      "sourceDimensions": [
+        2064,
+        2752
+      ],
+      "output": "shots/release-20261220/ipad/ru/01.jpg",
+      "outputSha256": "ca7e0ebfb0313c483fc01928f782f8663ef9a9050e6955ef91966386cb5a6373",
+      "outputDimensions": [
+        1032,
+        1376
+      ],
+      "outputBytes": 167635
+    },
+    {
+      "platform": "watch",
+      "locale": "ru",
+      "theme": "02-start",
+      "source": "docs/designs/store-previews-2026-12-20/watch/exports/ru/02-start.png",
+      "sourceSha256": "3b23660b030ecbfcc1842369bd25a17ab220d37c56cf73c0bb787468875ed8f6",
+      "sourceDimensions": [
+        416,
+        496
+      ],
+      "output": "shots/release-20261220/watch/ru/01.jpg",
+      "outputSha256": "b866adf0eee84f4f3e7513b2aef169d316efe44fdccf0cd55cb74430871f2b0b",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 41299
+    },
+    {
+      "platform": "iphone",
+      "locale": "ar",
+      "theme": "01",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/ar/01-01-watch.png",
+      "sourceSha256": "311d0337e0d28c3588aeb28eddee74fac928556bf23d382d70e530f3fc5ae28c",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/ar/01.jpg",
+      "outputSha256": "7a19ff3e52393f3f679aff31ebf5ad140bc3fb5ef620845ecc52c1ab3766fc57",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 132535
+    },
+    {
+      "platform": "iphone",
+      "locale": "ar",
+      "theme": "04-replay",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/ar/05-04-replay.png",
+      "sourceSha256": "d3c1356936e89c7aa07c58a2af1578d2e83f079eefea3e8d9a4dc16cd0637134",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/ar/02.jpg",
+      "outputSha256": "fb135246288ca1cc448414981e8cd28277019d42349458b2a1a970bab6951315",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 129344
+    },
+    {
+      "platform": "iphone",
+      "locale": "ar",
+      "theme": "06-summary-export",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/ar/04-06-summary-export.png",
+      "sourceSha256": "ce7c2e577ae8e76f216d6f1b415e53ae88125e5a2b6cd12379e1c18933a80815",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/ar/03.jpg",
+      "outputSha256": "517359a457412832c16fbd333176d3bb950d578393755768fb9335c8fa9bc0f6",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 148029
+    },
+    {
+      "platform": "ipad",
+      "locale": "ar",
+      "theme": "02-transcript",
+      "source": "docs/designs/store-previews-2026-12-20/ipad/exports/ar/02-02-transcript.png",
+      "sourceSha256": "e4ce3a4874cb38d19d89777aebd1995a9f2c1371ea66e5d04e4f92173dea4775",
+      "sourceDimensions": [
+        2064,
+        2752
+      ],
+      "output": "shots/release-20261220/ipad/ar/01.jpg",
+      "outputSha256": "00f0a7b0e7abd8268b6a955c48551999253d35f53dada9105866bd83f134016d",
+      "outputDimensions": [
+        1032,
+        1376
+      ],
+      "outputBytes": 159005
+    },
+    {
+      "platform": "watch",
+      "locale": "ar",
+      "theme": "02-start",
+      "source": "docs/designs/store-previews-2026-12-20/watch/exports/ar/02-start.png",
+      "sourceSha256": "a525a4ee155a9d5921f02c2619895a03f3790e971e30d2e3d87acad710005720",
+      "sourceDimensions": [
+        416,
+        496
+      ],
+      "output": "shots/release-20261220/watch/ar/01.jpg",
+      "outputSha256": "fe2968ffa1b93cf1db5fd518f53a5e81273b17768bee101234a7cb7686bbe4d6",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 39225
+    },
+    {
+      "platform": "iphone",
+      "locale": "hi",
+      "theme": "01",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/hi/01-01-watch.png",
+      "sourceSha256": "ffeeddf1f6e9121d83d563794f8b6e50abe7c7345b2c3df2cff2bfb3a608c882",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/hi/01.jpg",
+      "outputSha256": "06605c8f0b77cbccccfdf359f5b2d078ec7f439929ec59722d7d0fb3dee63de1",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 137471
+    },
+    {
+      "platform": "iphone",
+      "locale": "hi",
+      "theme": "04-replay",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/hi/05-04-replay.png",
+      "sourceSha256": "7d08be1c9302b42a20f7ff6a43245655acd87f475704680037a20008c9ab6400",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/hi/02.jpg",
+      "outputSha256": "7c23576d25885436c62fd28b28138f4b3ba12a5efac23b8f08eb41af4361290a",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 143923
+    },
+    {
+      "platform": "iphone",
+      "locale": "hi",
+      "theme": "06-summary-export",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/hi/04-06-summary-export.png",
+      "sourceSha256": "7e235336f7cd72038e6a00be2444d8ae0e72db7d622304d2f46139d231faec56",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/hi/03.jpg",
+      "outputSha256": "6c2927b9e891a28c704d0c936599fec73462dc5cf164e65186ff68e78ee353dc",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 158101
+    },
+    {
+      "platform": "ipad",
+      "locale": "hi",
+      "theme": "02-transcript",
+      "source": "docs/designs/store-previews-2026-12-20/ipad/exports/hi/02-02-transcript.png",
+      "sourceSha256": "14dd9bef600a3991dfb2831a9e4667baf5b9a2197ec99009c05d8943dcad38ea",
+      "sourceDimensions": [
+        2064,
+        2752
+      ],
+      "output": "shots/release-20261220/ipad/hi/01.jpg",
+      "outputSha256": "d0ba0fb8a45e76a15c4f16b4d04f12f7017046d171927b66967b27f3a55a9249",
+      "outputDimensions": [
+        1032,
+        1376
+      ],
+      "outputBytes": 165119
+    },
+    {
+      "platform": "watch",
+      "locale": "hi",
+      "theme": "02-start",
+      "source": "docs/designs/store-previews-2026-12-20/watch/exports/hi/02-start.png",
+      "sourceSha256": "6ae8696c680e803b7d36fec78fc2169a42b5bf5693dd4c1d336c075226ff5f1e",
+      "sourceDimensions": [
+        416,
+        496
+      ],
+      "output": "shots/release-20261220/watch/hi/01.jpg",
+      "outputSha256": "c26ee23a14d5860a5994076f08ac64f68a33fb68e9f1c441d4d99c19fbdd96b2",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 42782
+    },
+    {
+      "platform": "iphone",
+      "locale": "id",
+      "theme": "01",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/id/01-01-watch.png",
+      "sourceSha256": "27d29f6f51e9975aa3ded2985dd44001e8fc34e54cedaa3e1f0776a4cbe27a26",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/id/01.jpg",
+      "outputSha256": "755a591a50521e5b4e1c81c06b1e5455d3b2ff4777a5c71153f09a2d6a5ddb27",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 163122
+    },
+    {
+      "platform": "iphone",
+      "locale": "id",
+      "theme": "04-replay",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/id/05-04-replay.png",
+      "sourceSha256": "8d4d3a030129301c0f8ff1a28b56c5360c3e8977984be72bca829cd246498bb0",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/id/02.jpg",
+      "outputSha256": "18adddfc3bbadd56e4c23a13139a611d8ada3abf20518a149ad5123a7e05a92b",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 150933
+    },
+    {
+      "platform": "iphone",
+      "locale": "id",
+      "theme": "06-summary-export",
+      "source": "docs/designs/store-previews-2026-12-20/iphone/exports/id/04-06-summary-export.png",
+      "sourceSha256": "0b67dd42118443098bf69145fa87db89b5cd4979d4d78c6eedb894058996faec",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "output": "shots/release-20261220/iphone/id/03.jpg",
+      "outputSha256": "455b54f0676090dbeeaf8f9d5859a4b6321c0cef654ee86394e85eaa77e7300f",
+      "outputDimensions": [
+        660,
+        1434
+      ],
+      "outputBytes": 174157
+    },
+    {
+      "platform": "ipad",
+      "locale": "id",
+      "theme": "02-transcript",
+      "source": "docs/designs/store-previews-2026-12-20/ipad/exports/id/02-02-transcript.png",
+      "sourceSha256": "3bc2e667089be15d47b8871b77cad903e3a3bdd1f08edea9b99a3d580612992f",
+      "sourceDimensions": [
+        2064,
+        2752
+      ],
+      "output": "shots/release-20261220/ipad/id/01.jpg",
+      "outputSha256": "3ce270915fdeb6b7d79f2cad711c66bae0ee00952d1f49bce0ac76aea46211dd",
+      "outputDimensions": [
+        1032,
+        1376
+      ],
+      "outputBytes": 174164
+    },
+    {
+      "platform": "watch",
+      "locale": "id",
+      "theme": "02-start",
+      "source": "docs/designs/store-previews-2026-12-20/watch/exports/id/02-start.png",
+      "sourceSha256": "247e2168e3db60e84ffb23b57c7fdac0f65b1c0ca06dc4cf7a17ec5fbc805908",
+      "sourceDimensions": [
+        416,
+        496
+      ],
+      "output": "shots/release-20261220/watch/id/01.jpg",
+      "outputSha256": "6b709e6af9bea3023fa5559ab4c065e4d0903700f4967e4fdfc88e701121b2b3",
+      "outputDimensions": [
+        416,
+        496
+      ],
+      "outputBytes": 43424
+    }
+  ]
+}

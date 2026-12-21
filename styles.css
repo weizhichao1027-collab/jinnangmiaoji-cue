@@ -80,7 +80,7 @@ thead { background: var(--panel); }
 .device-pair > div { min-width: 0; }
 .watch-shot { max-width: 208px; margin: var(--space-md) auto; }
 .ipad-shot { margin-block: var(--space-md); }
-.ipad-shot img { border: 1px solid var(--line); border-radius: 8px; }
+.ipad-shot img { display: block; max-width: 360px; margin-inline: auto; border: 1px solid var(--line); border-radius: 8px; }
 @media (min-width: 900px) {
   .device-pair { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); }
   .rail { justify-content: space-between; }
