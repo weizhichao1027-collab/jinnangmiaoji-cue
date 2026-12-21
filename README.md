@@ -63,6 +63,8 @@ For browser QA, serve this checkout at the actual project path `/jinnangmiaoji-c
 
 Each page has a localized title and description, self-canonical, 13 reciprocal `hreflang` alternatives and `x-default`, social metadata and JSON-LD. Product pages describe the two software applications, current versions, release notes and device screenshots. Support and legal pages provide breadcrumbs. FAQ structured answers come from visible page content. Free-install offers describe the download price, with Pro and provider terms in visible copy.
 
+`d75d2ffe6b79c9c9f95139ee5aace958.txt` at the site root is the IndexNow key file; the 52 URLs were submitted to `https://api.indexnow.org/indexnow` after the 2026-12-21 release.
+
 `sitemap.xml` lists all 52 canonical URLs and their language alternatives. `app-facts.json` contains factual topics with text and matching visible source links in all 13 languages. `llms.txt` and `llms-full.txt` provide additional source-linked references. Page heads link to the sitemap and facts. The release verifier checks the iOS timed trial and Mac usage policy independently.
 
 GitHub Pages hosts this project under a path. Crawlers use `https://weizhichao1027-collab.github.io/robots.txt` for origin policy. The project's own `robots.txt` provides a useful sitemap reference at the project URL. Submit `sitemap.xml` through a verified Search Console property when account access is available. Site publication and automated checks establish deployment and content consistency. Search engines control indexing, ranking, rich results and AI citations.
