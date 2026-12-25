@@ -1,10 +1,10 @@
 # Dictation Notes · 听写笔记
 
-Updated on 2026-12-21. The official App Store ID is 6783130548. Published by Shanghai Qishan Cultural Communication Co., Ltd.. Contact 281916057@qq.com.
+Updated on 2026-12-25. The official App Store ID is 6783130548. Published by Shanghai Qishan Cultural Communication Co., Ltd.. Contact 281916057@qq.com.
 
 ## Distribution
 
-Mac 1.2.6 requires macOS 14.0 or later and supports Apple Silicon, Intel. iPhone 1.1.7 supports iOS 17.0 or later, iPadOS 17.0 or later. Apple Watch requires watchOS 10.0 or later and Pro activation on its paired iPhone.
+Mac 1.2.6 requires macOS 14.0 or later and supports Apple Silicon, Intel. iPhone 1.1.10 supports iOS 17.0 or later, iPadOS 17.0 or later. Apple Watch requires watchOS 10.0 or later and Pro activation on its paired iPhone.
 
 Install from the [Mac App Store](https://apps.apple.com/app/id6783130548?platform=mac) or [iPhone and iPad App Store](https://apps.apple.com/app/id6783130548?platform=iphone).
 
@@ -12,9 +12,9 @@ The interface and website support en, zh-Hans, zh-Hant, ja, ko, es, fr, de, pt-B
 
 ## Platforms
 
-Mac 1.2.6 requires macOS 14+ and supports Apple Silicon and Intel. iPhone and iPad 1.1.7 require iOS 17+. Apple Watch requires watchOS 10+ and Pro activation on the paired iPhone. The apps offer 13 interface languages.
+Mac 1.2.6 requires macOS 14+ and supports Apple Silicon and Intel. iPhone and iPad 1.1.10 require iOS 17+. Apple Watch requires watchOS 10+ and Pro activation on the paired iPhone. The apps offer 13 interface languages.
 
-Mac 1.2.6 需要 macOS 14+，支持 Apple Silicon 与 Intel。iPhone 与 iPad 1.1.7 需要 iOS 17+。Apple Watch 需要 watchOS 10+，并在配对 iPhone 激活 Pro 权限。应用提供 13 种界面语言。
+Mac 1.2.6 需要 macOS 14+，支持 Apple Silicon 与 Intel。iPhone 与 iPad 1.1.10 需要 iOS 17+。Apple Watch 需要 watchOS 10+，并在配对 iPhone 激活 Pro 权限。应用提供 13 种界面语言。
 
 Read the corresponding [English](https://weizhichao1027-collab.github.io/jinnangmiaoji-cue/en/#platforms) and [简体中文](https://weizhichao1027-collab.github.io/jinnangmiaoji-cue/#platforms) sections.
 
@@ -44,11 +44,11 @@ Read the corresponding [English](https://weizhichao1027-collab.github.io/jinnang
 
 ## Free features
 
-iPhone · iPad (iOS 1.1.7) — After the trial, search, precise playback, new AI actions, sharing and backups require purchase. Basic recording, viewing and editing saved content, normal playback and backup restoration remain free.
+iPhone · iPad (iOS 1.1.10) — After the trial, search, precise playback, new AI actions, sharing and backups require purchase. Basic recording, viewing and editing saved content, normal playback and backup restoration remain free.
 
 Mac dictation, history, local editing and normal playback stay free.
 
-iPhone · iPad (iOS 1.1.7) — 到期后，搜索、重点定位、新的 AI 操作、分享与备份等专业功能需要买断。基础录音、查看和编辑已有资料、普通回放与恢复备份仍可使用。
+iPhone · iPad (iOS 1.1.10) — 到期后，搜索、重点定位、新的 AI 操作、分享与备份等专业功能需要买断。基础录音、查看和编辑已有资料、普通回放与恢复备份仍可使用。
 
 Mac 本机听写、历史、本地编辑与普通回放持续免费。
 
@@ -56,9 +56,9 @@ Read the corresponding [English](https://weizhichao1027-collab.github.io/jinnang
 
 ## Purchase and provider fees
 
-iPhone · iPad (iOS 1.1.7) — Basic features are free. Claim one optional 7-day Pro trial with no automatic charge when it ends. Mac can claim one 7-day Pro trial. It runs for 168 consecutive hours from a successful claim and does not auto-charge when it ends. Restoring purchases keeps the original start time. If this Apple Account already claimed the trial on iPhone, Mac treats that claim as used. Unused counts from the earlier per-use trial remain, and the 7-day trial does not consume them. Continued access is then a one-time purchase.
+iPhone · iPad (iOS 1.1.10) — Basic features are free. Claim one optional 7-day Pro trial with no automatic charge when it ends. Mac can claim one 7-day Pro trial. It runs for 168 consecutive hours from a successful claim and does not auto-charge when it ends. Restoring purchases keeps the original start time. If this Apple Account already claimed the trial on iPhone, Mac treats that claim as used. Unused counts from the earlier per-use trial remain, and the 7-day trial does not consume them. Continued access is then a one-time purchase.
 
-iPhone · iPad (iOS 1.1.7) — 基础功能免费。专业版可主动领取一次 7 天体验，到期不会自动扣款。 Mac 可领取一次 7 天体验，从成功领取起连续 168 小时，到期不自动扣款。恢复购买沿用原来的开始时间。同一 Apple 账户在 iPhone 上领过，Mac 也算已经领过。用过按次试用的，剩余次数还在，这 7 天不扣这些次数。之后一次买断。
+iPhone · iPad (iOS 1.1.10) — 基础功能免费。专业版可主动领取一次 7 天体验，到期不会自动扣款。 Mac 可领取一次 7 天体验，从成功领取起连续 168 小时，到期不自动扣款。恢复购买沿用原来的开始时间。同一 Apple 账户在 iPhone 上领过，Mac 也算已经领过。用过按次试用的，剩余次数还在，这 7 天不扣这些次数。之后一次买断。
 
 Read the corresponding [English](https://weizhichao1027-collab.github.io/jinnangmiaoji-cue/en/#pricing) and [简体中文](https://weizhichao1027-collab.github.io/jinnangmiaoji-cue/#pricing) sections.
 
@@ -176,13 +176,9 @@ Read the corresponding [English](https://weizhichao1027-collab.github.io/jinnang
 
 ## Release highlights
 
-Reading dictation notes is smoother: move between transcript, summary, and highlights without the bottom navigation jumping. Saved dictation recordings can now be transcribed again. Fixed an issue where the end of long recordings could be lost during transcription.
+New welcome screen: start recording and transcribing right from the first launch — no API key needed. General improvements.
 
-Mac: A summary is written for this recording. The summary page shows the same text you copy or export, and the source passages can still be expanded. Follow-up adds a short message you can send after the action items. If you cancel the send prompt for cloud transcription, that metered trial use is returned. Clearing recordings or deleting every session says exactly what will be removed. A sentence you edit while recording is not overwritten by an unfinished autosave.
-
-改进听写笔记阅读体验：原文、整理和重点三栏切换更顺，打开笔记时底部导航保持稳定。已保存的听写录音可以重新转写。修复长录音转写尾段偶尔丢失的问题，提升转写稳定性。
-
-Mac：纪要按这一场录音来写。纪要页上看到的就是复制和导出的那一篇，原文依据仍可展开。跟进事项后面多一段可以直接发出去的短消息。云端转写弹出允许发送后如果取消，按次试用的这一次会还回去。清空录音和删除全部会话时，确认框写明要删什么。录音时改过的句子，不会被还没写完的自动保存盖回去。
+新增欢迎页：第一次打开就能直接开始录音听写，不用先配置 API Key。细节体验改进。
 
 Read the corresponding [English](https://weizhichao1027-collab.github.io/jinnangmiaoji-cue/en/#whats-new) and [简体中文](https://weizhichao1027-collab.github.io/jinnangmiaoji-cue/#whats-new) sections.
 
@@ -190,13 +186,13 @@ Read the corresponding [English](https://weizhichao1027-collab.github.io/jinnang
 
 Turn meetings, lectures, interviews and spoken ideas into notes you can revisit. Dictation Notes brings together iPhone audio recording, live speech-to-text and optional AI meeting summaries.
 
-On iPhone and iPad 1.1.7, open each note as the transcript, one summary, or the highlights.
+On iPhone and iPad 1.1.10, open each note as the transcript, one summary, or the highlights.
 
 Edit the transcript or summary on the open note. Save writes it back; Cancel discards unsaved text. Exporting a recording that is already M4A does not re-encode the whole file. While editing, you can scroll to the last line. Transcription and summary of a saved recording finish the step already in progress after you leave the app or lock the screen.
 
 把会议、课堂、访谈和灵感，整理成可回听、可查找的笔记。听写笔记结合 iPhone 随身录音、实时语音转文字和可选 AI 会议纪要，帮助你从记录走到行动。
 
-iPhone 与 iPad 1.1.7 打开笔记后，可在原文、整理和重点之间查看。
+iPhone 与 iPad 1.1.10 打开笔记后，可在原文、整理和重点之间查看。
 
 原文和纪要可以在当前笔记里直接修改，保存后写回，取消则不保留未保存的内容。导出录音时，已经是 M4A 的不必整段重新编码。编辑时可以滑到最后一行。 已经保存的录音，转写和整理在离开应用或锁屏后会先做完正在进行的这一步。
 
@@ -320,9 +316,9 @@ Read the corresponding [English](https://weizhichao1027-collab.github.io/jinnang
 
 ## How do I switch among transcript, summary and highlights?
 
-On iPhone or iPad 1.1.7, open a note and switch among transcript, summary and highlights. The transcript is the recognized text with its times. The summary is one piece written from that transcript. Highlights are moments you marked, listed by time. All three stay in the note on this device.
+On iPhone or iPad 1.1.10, open a note and switch among transcript, summary and highlights. The transcript is the recognized text with its times. The summary is one piece written from that transcript. Highlights are moments you marked, listed by time. All three stay in the note on this device.
 
-在 iPhone 或 iPad 1.1.7 打开一条笔记，可在原文、整理和重点之间切换。原文是带时间的识别文字。整理是按整篇原文写成的一篇。重点是你标出的时刻，按时间列出。这三部分都留在这台设备的笔记里。
+在 iPhone 或 iPad 1.1.10 打开一条笔记，可在原文、整理和重点之间切换。原文是带时间的识别文字。整理是按整篇原文写成的一篇。重点是你标出的时刻，按时间列出。这三部分都留在这台设备的笔记里。
 
 Read the corresponding [English](https://weizhichao1027-collab.github.io/jinnangmiaoji-cue/en/support.html#note-views) and [简体中文](https://weizhichao1027-collab.github.io/jinnangmiaoji-cue/support.html#note-views) sections.
 
@@ -330,11 +326,11 @@ Read the corresponding [English](https://weizhichao1027-collab.github.io/jinnang
 
 When a summary is present, regenerate it or edit the text. Regenerating sends the transcript to the AI provider you chose after the app names the recipient and you agree. After the trial this needs Pro and your own API. Editing the saved summary stays on the device. Compare the result with the transcript before you rely on it.
 
-On iPhone or iPad 1.1.7, edit the transcript or the summary on the open note. Save writes it back. Cancel discards unsaved text, and you can scroll to the last line. On Mac 1.2.6, the summary is one piece you can regenerate or edit.
+On iPhone or iPad 1.1.10, edit the transcript or the summary on the open note. Save writes it back. Cancel discards unsaved text, and you can scroll to the last line. On Mac 1.2.6, the summary is one piece you can regenerate or edit.
 
 已有纪要时，可以重新生成，也可以直接改文字。重新生成会把原文交给你选择的 AI 服务商；应用会先说明接收方，你同意后才发送。体验结束后这需要专业版，并使用你自己的 API。编辑已经保存的纪要留在本机。使用前请对照原文核对。
 
-在 iPhone 或 iPad 1.1.7 上，原文和纪要可以在当前笔记里直接修改。保存后写回，取消则不保留未保存的内容，编辑时可以滑到最后一行。Mac 1.2.6 的纪要按整篇原文写成一篇，可以重新生成或编辑。
+在 iPhone 或 iPad 1.1.10 上，原文和纪要可以在当前笔记里直接修改。保存后写回，取消则不保留未保存的内容，编辑时可以滑到最后一行。Mac 1.2.6 的纪要按整篇原文写成一篇，可以重新生成或编辑。
 
 Read the corresponding [English](https://weizhichao1027-collab.github.io/jinnangmiaoji-cue/en/support.html#summary-edit) and [简体中文](https://weizhichao1027-collab.github.io/jinnangmiaoji-cue/support.html#summary-edit) sections.
 
@@ -364,23 +360,23 @@ Read the corresponding [English](https://weizhichao1027-collab.github.io/jinnang
 
 ## Edit the transcript or summary on the open note
 
-On iPhone or iPad 1.1.7, edit the transcript or the summary on the note you already have open. Save writes the text back. Cancel discards unsaved text. While editing, you can scroll to the last line. The saved edit stays on this device. Regenerating the summary still sends text only after the app names the recipient and you agree.
+On iPhone or iPad 1.1.10, edit the transcript or the summary on the note you already have open. Save writes the text back. Cancel discards unsaved text. While editing, you can scroll to the last line. The saved edit stays on this device. Regenerating the summary still sends text only after the app names the recipient and you agree.
 
-在 iPhone 或 iPad 1.1.7 上，原文和纪要可以在当前打开的笔记里直接修改。保存后写回，取消则不保留未保存的内容。编辑时可以滑到最后一行。保存后的修改留在这台设备上。重新生成纪要仍会先说明接收方，你同意后才发送文字。
+在 iPhone 或 iPad 1.1.10 上，原文和纪要可以在当前打开的笔记里直接修改。保存后写回，取消则不保留未保存的内容。编辑时可以滑到最后一行。保存后的修改留在这台设备上。重新生成纪要仍会先说明接收方，你同意后才发送文字。
 
 Read the corresponding [English](https://weizhichao1027-collab.github.io/jinnangmiaoji-cue/en/support.html#edit-note) and [简体中文](https://weizhichao1027-collab.github.io/jinnangmiaoji-cue/support.html#edit-note) sections.
 
 ## Export a recording that is already M4A
 
-On iPhone or iPad 1.1.7, exporting a recording that is already M4A does not re-encode the whole file. The file stays on this device until you share it.
+On iPhone or iPad 1.1.10, exporting a recording that is already M4A does not re-encode the whole file. The file stays on this device until you share it.
 
-在 iPhone 或 iPad 1.1.7 上，导出录音时，已经是 M4A 的不必整段重新编码。文件留在这台设备上，直到你自己分享出去。
+在 iPhone 或 iPad 1.1.10 上，导出录音时，已经是 M4A 的不必整段重新编码。文件留在这台设备上，直到你自己分享出去。
 
 Read the corresponding [English](https://weizhichao1027-collab.github.io/jinnangmiaoji-cue/en/support.html#export-m4a) and [简体中文](https://weizhichao1027-collab.github.io/jinnangmiaoji-cue/support.html#export-m4a) sections.
 
 ## How do I record, transcribe and replay on iPhone or iPad?
 
-On iPhone or iPad 1.1.7, open a note as the transcript, one summary, or highlights. The summary can be regenerated or edited, and a highlight plays from its time.
+On iPhone or iPad 1.1.10, open a note as the transcript, one summary, or highlights. The summary can be regenerated or edited, and a highlight plays from its time.
 
 Record on iPhone, pause and resume, then transcribe with Apple speech recognition. Read a compact transcript preview or open the full text. Edit saved text and titles. With Pro, search titles and transcripts, and jump to marked moments or transcript timestamps. Use your chosen AI service for full-recording summaries, takeaways and action items. Open cited source text to check the result.
 
@@ -388,7 +384,7 @@ User-started iPhone and Watch audio recordings can continue in the background or
 
 With Pro, export original text, summaries, audio or a backup. Restoring an existing backup is free and merges records, skipping matching IDs and records marked deleted. Backups contain note content and available audio. API keys, purchase credentials and system settings are excluded.
 
-在 iPhone 或 iPad 1.1.7 打开笔记后，可以查看原文、一篇整理或重点。整理可以重新生成或编辑，重点从它的时间开始回听。
+在 iPhone 或 iPad 1.1.10 打开笔记后，可以查看原文、一篇整理或重点。整理可以重新生成或编辑，重点从它的时间开始回听。
 
 用手机录音，支持暂停与继续。稍后使用 Apple 语音识别转成文字。 阅读原文预览或打开全文，编辑已保存文字与标题。 专业版可搜索标题与原文，按重点或文字时间点回听。 使用自选 AI 服务整理全篇纪要、结论与行动事项，并打开引用原文核查。
 
@@ -442,11 +438,11 @@ Read the corresponding [English](https://weizhichao1027-collab.github.io/jinnang
 
 With Pro, export original text, summaries, audio or a backup from a note. Import audio into a new or existing note when the format is supported by the app, then transcribe with Apple speech recognition or your configured provider. Restoring a backup merges records and skips matching IDs and records marked deleted. API keys and purchase credentials are not included in backups.
 
-On iPhone or iPad 1.1.7, exporting a recording that is already M4A does not re-encode the whole file. The file stays on the device until you share it.
+On iPhone or iPad 1.1.10, exporting a recording that is already M4A does not re-encode the whole file. The file stays on the device until you share it.
 
 专业版可从笔记导出原文、纪要、音频或备份。在应用支持的格式下，可将音频导入新笔记或已有笔记，再用 Apple 语音识别或已配置服务商转写。恢复备份会合并记录，并跳过同 ID 与已标记删除的记录。备份不含 API 密钥和购买凭据。
 
-在 iPhone 或 iPad 1.1.7 上，导出已经是 M4A 的录音不必整段重新编码。文件留在这台设备上，直到你自己分享出去。
+在 iPhone 或 iPad 1.1.10 上，导出已经是 M4A 的录音不必整段重新编码。文件留在这台设备上，直到你自己分享出去。
 
 Read the corresponding [English](https://weizhichao1027-collab.github.io/jinnangmiaoji-cue/en/support.html#audio-import-export) and [简体中文](https://weizhichao1027-collab.github.io/jinnangmiaoji-cue/support.html#audio-import-export) sections.
 
@@ -468,7 +464,7 @@ Read the corresponding [English](https://weizhichao1027-collab.github.io/jinnang
 
 ## How trial and unlock work
 
-iPhone · iPad (iOS 1.1.7) — Basic features are free. Claim one optional 7-day Pro trial with no automatic charge when it ends.
+iPhone · iPad (iOS 1.1.10) — Basic features are free. Claim one optional 7-day Pro trial with no automatic charge when it ends.
 
 Try all available Pro features. After the trial, search, precise playback, new AI actions, sharing and backups require purchase. Basic recording, viewing and editing saved content, normal playback and backup restoration remain free.
 
@@ -484,7 +480,7 @@ One-time App Store purchase. See your storefront for the price.
 
 AI and cloud transcription require your own API. Provider fees are separate. The app supplies no keys or credits.
 
-iPhone · iPad (iOS 1.1.7) — 基础功能免费。专业版可主动领取一次 7 天体验，到期不会自动扣款。
+iPhone · iPad (iOS 1.1.10) — 基础功能免费。专业版可主动领取一次 7 天体验，到期不会自动扣款。
 
 体验包含所有已提供的专业功能。到期后，搜索、重点定位、新的 AI 操作、分享与备份等专业功能需要买断。基础录音、查看和编辑已有资料、普通回放与恢复备份仍可使用。
 
